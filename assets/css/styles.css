@@ -1,13 +1,137 @@
-* {box-sizing: border-box; margin:0; padding:0; font-family: Inter, Arial, sans-serif;}
-body {background:#f5f7fb; color:#222;}
-.hero{background:#fff; padding:24px; text-align:center; border-bottom:1px solid #eee;}
-.main{display:flex; justify-content:center; padding:40px 16px;}
-.card{width:360px; background:#fff; padding:20px; border-radius:8px; box-shadow:0 8px 30px rgba(2,6,23,0.08);}
-.tabs{display:flex; gap:8px; margin-bottom:12px;}
-.tabs button{flex:1;padding:8px;border:1px solid #e6e9ef;border-radius:6px;background:transparent; cursor:pointer;}
-.tabs button.active{background:#2b6ef6;color:#fff;border-color:#2b6ef6;}
-.form{display:none; flex-direction:column; gap:10px;}
-.form.active{display:flex;}
-.form input{padding:10px;border:1px solid #ddd;border-radius:6px;}
-.form button{padding:10px;border:none;border-radius:6px;background:#2b6ef6;color:#fff;cursor:pointer;}
-.footer{text-align:center;padding:20px;color:#777;}
+/* Reset Dasar dan Pengaturan Font */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #FFFBF5; /* Warna Soft Cream */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Kontainer Utama Hero Section */
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* 2 kolom untuk desktop */
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem 4rem;
+    max-width: 1200px;
+    width: 100%;
+}
+
+/* Konten Teks di Sebelah Kiri */
+.hero-content {
+    animation: fadeIn 1s ease-in-out;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.2;
+    color: #2d2d2d;
+}
+
+.hero-title .highlight {
+    color: #EC4899; /* Warna Primary Pink */
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: #666;
+    margin-top: 1.5rem;
+    line-height: 1.7;
+}
+
+/* Tombol Aksi */
+.hero-actions {
+    margin-top: 2.5rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+    background-color: #EC4899; /* Primary Pink */
+    color: white;
+}
+
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(236, 72, 153, 0.4);
+}
+
+.btn-secondary {
+    background-color: #fff;
+    color: #EC4899;
+    border: 2px solid #EC4899;
+}
+
+.btn-secondary:hover {
+    transform: translateY(-3px);
+    background-color: #fce7f3; /* Soft Pink */
+}
+
+/* Kontainer Gambar di Sebelah Kanan */
+.hero-image-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 1.5s ease-in-out;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Animasi Sederhana */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Media Query untuk Responsif di Mobile */
+@media (max-width: 992px) {
+    .hero {
+        grid-template-columns: 1fr; /* Ubah jadi 1 kolom */
+        text-align: center;
+        padding: 2rem;
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-image-container {
+        margin-top: 2rem;
+    }
+}
