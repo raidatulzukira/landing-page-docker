@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Landing Page Modern</title>
+    <title>Selamat Datang di Portofolio Saya</title>
     <link rel="stylesheet" href="assets/css/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,23 +11,72 @@
 </head>
 <body>
 
+    <header class="navbar">
+        <div class="container">
+            <h1 class="logo"><a href="#">Rizki.dev</a></h1>
+            <nav>
+                <ul>
+                    <li><a href="#">Beranda</a></li>
+                    <li><a href="#">Tentang</a></li>
+                    <li><a href="#">Portofolio</a></li>
+                    <li><a href="#">Kontak</a></li>
+                    <li><a href="login.html" class="btn btn-nav-login">Login</a></li>
+                    <li><a href="register.html" class="btn btn-nav-register">Register</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
     <main class="hero">
-        <div class="hero-content">
-            <h1 class="hero-title">
-                Kelola Bisnis Anda dengan <span class="highlight">Lebih Mudah</span>
-            </h1>
-            <p class="hero-description">
-                Solusi modern untuk memantau, mengatur, dan mengoptimalkan persediaan produk Anda secara efisien.
-            </p>
-            <div class="hero-actions">
-                <a href="#" class="btn btn-primary">Mulai Sekarang</a>
-                <a href="#" class="btn btn-secondary">Pelajari Lebih Lanjut</a>
+        <div class="container hero-layout">
+            <div class="hero-content">
+                <h2 class="hero-title">
+                    Halo, Saya <span class="highlight">Rizki</span><br>Seorang Pengembang Web.
+                </h2>
+                <p class="hero-description">
+                    Selamat datang di halaman personal saya! Saya bersemangat dalam membangun solusi web yang inovatif dan efektif. Jelajahi karya-karya saya.
+                </p>
+                <div class="hero-actions">
+                    <a href="#portofolio" class="btn btn-primary">Lihat Portofolio</a>
+                    <a href="#kontak" class="btn btn-secondary">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <img src="https://images.unsplash.com/photo-1510915228340-a151b75a1670?q=80&w=1932&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Rizki sebagai Pengembang Web" class="hero-image">
             </div>
         </div>
-        <div class="hero-image-container">
-            <img src="https://images.unsplash.com/photo-1579298245158-33e8f558f728?q=80&w=2070&auto=format&fit=crop" alt="Ilustrasi Manajemen Stok" class="hero-image">
-        </div>
     </main>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h3>Tentang Saya</h3>
+            <p>Saya memiliki pengalaman dalam pengembangan front-end dan back-end, dengan fokus pada pengalaman pengguna yang intuitif dan performa tinggi. Saya selalu antusias untuk mempelajari teknologi baru dan menghadapi tantangan.</p>
+        </div>
+    </section>
+
+    <section id="portofolio" class="section bg-light-cream">
+        <div class="container">
+            <h3>Karya Pilihan</h3>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <h4>Proyek A</h4>
+                    <p>Deskripsi singkat proyek A.</p>
+                </div>
+                <div class="portfolio-item">
+                    <h4>Proyek B</h4>
+                    <p>Deskripsi singkat proyek B.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="section">
+        <div class="container">
+            <h3>Hubungi Saya</h3>
+            <p>Tertarik untuk bekerja sama? Jangan ragu untuk menghubungi saya melalui email atau media sosial.</p>
+            <p>Email: <a href="mailto:rizki@example.com">rizki@example.com</a></p>
+        </div>
+    </section>
 
 </body>
 </html>

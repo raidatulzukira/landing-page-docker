@@ -7,23 +7,109 @@
 
 body {
     font-family: 'Poppins', sans-serif;
-    background-color: #FFFBF5; /* Warna Soft Cream */
+    background-color: #F5EFE8; /* Warna Soft Cream Spesifik */
     color: #333;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 100vh;
+    line-height: 1.6;
 }
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #F5EFE8; /* Soft Cream */
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.logo a {
+    text-decoration: none;
+    color: #333;
+    transition: color 0.3s ease;
+}
+.logo a:hover {
+    color: #EC4899; /* Primary Pink untuk hover */
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul li {
+    margin-left: 1.5rem;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #EC4899; /* Primary Pink untuk hover */
+}
+
+/* Tombol Navigasi */
+.btn-nav-login {
+    background-color: #EC4899; /* Primary Pink */
+    color: white !important;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-nav-login:hover {
+    background-color: #D6338B;
+    transform: translateY(-2px);
+}
+
+.btn-nav-register {
+    background-color: transparent;
+    color: #EC4899 !important;
+    border: 2px solid #EC4899;
+    padding: 0.5rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+.btn-nav-register:hover {
+    background-color: #FCE7F3; /* Soft Pink */
+    transform: translateY(-2px);
+}
+
 
 /* Kontainer Utama Hero Section */
 .hero {
+    min-height: calc(100vh - 80px); /* Kurangi tinggi navbar */
+    display: flex;
+    align-items: center;
+    padding: 3rem 0;
+}
+
+.hero-layout {
     display: grid;
     grid-template-columns: 1fr 1fr; /* 2 kolom untuk desktop */
     align-items: center;
-    gap: 2rem;
-    padding: 2rem 4rem;
-    max-width: 1200px;
-    width: 100%;
+    gap: 3rem;
 }
 
 /* Konten Teks di Sebelah Kiri */
@@ -32,19 +118,19 @@ body {
 }
 
 .hero-title {
-    font-size: 3.5rem;
+    font-size: 3.8rem;
     font-weight: 800;
     line-height: 1.2;
     color: #2d2d2d;
 }
 
 .hero-title .highlight {
-    color: #EC4899; /* Warna Primary Pink */
+    color: #F4C2C2; /* Warna Soft Pink Spesifik */
 }
 
 .hero-description {
-    font-size: 1.1rem;
-    color: #666;
+    font-size: 1.15rem;
+    color: #555;
     margin-top: 1.5rem;
     line-height: 1.7;
 }
@@ -57,13 +143,13 @@ body {
 }
 
 .btn {
-    padding: 0.8rem 2rem;
+    padding: 0.9rem 2.2rem;
     border-radius: 8px;
     text-decoration: none;
     font-weight: 600;
-    font-size: 0.9rem;
+    font-size: 1rem;
     transition: all 0.3s ease;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
 .btn-primary {
@@ -84,7 +170,7 @@ body {
 
 .btn-secondary:hover {
     transform: translateY(-3px);
-    background-color: #fce7f3; /* Soft Pink */
+    background-color: #FCE7F3; /* Light Pink */
 }
 
 /* Kontainer Gambar di Sebelah Kanan */
@@ -99,7 +185,7 @@ body {
     max-width: 100%;
     height: auto;
     border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
 }
 
 /* Animasi Sederhana */
@@ -114,24 +200,123 @@ body {
     }
 }
 
+/* Bagian Lainnya */
+.section {
+    padding: 4rem 0;
+    text-align: center;
+}
+
+.section h3 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2d2d2d;
+    margin-bottom: 1.5rem;
+}
+
+.section p {
+    max-width: 800px;
+    margin: 0 auto 1.5rem auto;
+    color: #555;
+}
+
+.bg-light-cream {
+    background-color: #FCF7F3; /* Sedikit lebih gelap dari Soft Cream utama */
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+.portfolio-item {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item:hover {
+    transform: translateY(-5px);
+}
+
+.portfolio-item h4 {
+    font-size: 1.5rem;
+    color: #EC4899;
+    margin-bottom: 0.8rem;
+}
+.portfolio-item p {
+    font-size: 0.95rem;
+    color: #666;
+    margin: 0;
+}
+
 
 /* Media Query untuk Responsif di Mobile */
 @media (max-width: 992px) {
-    .hero {
+    .navbar .container {
+        flex-direction: column;
+    }
+    .navbar ul {
+        margin-top: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .navbar ul li {
+        margin: 0.5rem 0.8rem;
+    }
+
+    .hero-layout {
         grid-template-columns: 1fr; /* Ubah jadi 1 kolom */
         text-align: center;
-        padding: 2rem;
+        padding: 1.5rem;
     }
 
     .hero-title {
-        font-size: 2.5rem;
+        font-size: 2.8rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
     }
 
     .hero-actions {
         justify-content: center;
+        flex-direction: column; /* Tombol jadi vertikal di mobile */
+        gap: 0.8rem;
+    }
+    .hero-actions .btn {
+        width: 100%;
     }
 
     .hero-image-container {
-        margin-top: 2rem;
+        margin-top: 2.5rem;
+    }
+
+    .hero-image {
+        width: 80%; /* Gambar sedikit lebih kecil di mobile */
+    }
+
+    .section h3 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2.2rem;
+    }
+    .hero-description {
+        font-size: 0.9rem;
+    }
+    .navbar ul li {
+        margin: 0.4rem 0.6rem;
+    }
+    .btn {
+        padding: 0.7rem 1.5rem;
+        font-size: 0.85rem;
     }
 }
