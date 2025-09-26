@@ -1,0 +1,13 @@
+* {box-sizing: border-box; margin:0; padding:0; font-family: Inter, Arial, sans-serif;}
+body {background:#f5f7fb; color:#222;}
+.hero{background:#fff; padding:24px; text-align:center; border-bottom:1px solid #eee;}
+.main{display:flex; justify-content:center; padding:40px 16px;}
+.card{width:360px; background:#fff; padding:20px; border-radius:8px; box-shadow:0 8px 30px rgba(2,6,23,0.08);}
+.tabs{display:flex; gap:8px; margin-bottom:12px;}
+.tabs button{flex:1;padding:8px;border:1px solid #e6e9ef;border-radius:6px;background:transparent; cursor:pointer;}
+.tabs button.active{background:#2b6ef6;color:#fff;border-color:#2b6ef6;}
+.form{display:none; flex-direction:column; gap:10px;}
+.form.active{display:flex;}
+.form input{padding:10px;border:1px solid #ddd;border-radius:6px;}
+.form button{padding:10px;border:none;border-radius:6px;background:#2b6ef6;color:#fff;cursor:pointer;}
+.footer{text-align:center;padding:20px;color:#777;}
